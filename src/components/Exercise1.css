@@ -1,0 +1,58 @@
+.exercise1 {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #171717;
+    border-radius: 10px;
+    margin: 50px 0;
+    width: 450px;
+    justify-self: center;
+    padding: 30px;
+    gap: 30px;
+}
+
+.exercise1 h1 {
+  letter-spacing: 0.15rem;
+  font-family: 'Lato', sans-serif;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.exercise1 menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+.exercise1 menu button {
+  width: 5rem;
+  text-align: center;
+  border: none;
+  background: none;
+  color: white;
+  font-family: inherit;
+  font-size: inherit;
+  cursor: pointer;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+}
+
+.exercise1 menu li:first-child button {
+  background: linear-gradient(#147a42, #0b7555);
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.3);
+}
+
+.exercise1 menu li:first-child button:hover {
+  background: linear-gradient(#169d75, #13954e);
+}
+
+.exercise1 .exercise1 menu li:last-child button {
+  background: linear-gradient(#ad2424, #8b2323);
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.3);
+}
+
+.exercise1 menu li:last-child button:hover {
+  background: linear-gradient(#bd4e4e, #cd3030);
+}

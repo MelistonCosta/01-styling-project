@@ -103,3 +103,7 @@ input.invalid {
 .text-button:hover {
   color: #f0920e;
 }
+
+.center {
+  text-align: center;
+}
