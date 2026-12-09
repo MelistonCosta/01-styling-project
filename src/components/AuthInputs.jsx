@@ -24,7 +24,7 @@ export default function AuthInputs() {
     <div id="auth-inputs">
       <div className="controls">
         <p>
-          <label className='label invalid'>Email</label>
+          <label className={emailNotValid ? 'label invalid' : 'label'}>Email</label>
           <input
             type="email"
             className={emailNotValid ? 'invalid' : undefined}
