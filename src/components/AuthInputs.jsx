@@ -55,21 +55,33 @@ export default function AuthInputs() {
       </div> */}
       <ControlContainer>
         <p>
-          <label className={`label ${emailNotValid ? 'invalid' : ''}`}>Email</label>
-          <input
+          {/* <label className={`label ${emailNotValid ? 'invalid' : ''}`}>Email</label> */}
+          <Label className={`label ${emailNotValid ? 'invalid' : ''}`}>Email</Label>
+          {/* <input
+            type="email"
+            className={emailNotValid ? 'invalid' : undefined}
+            onChange={(event) => handleInputChange('email', event.target.value)}
+            /> */}
+          <Input
             type="email"
             className={emailNotValid ? 'invalid' : undefined}
             onChange={(event) => handleInputChange('email', event.target.value)}
           />
         </p>
         <p>
-          <label className={`label ${passwordNotValid ? 'invalid' : ''}`}>Password</label>
-          <input
+          {/* <label className={`label ${passwordNotValid ? 'invalid' : ''}`}>Password</label> */}
+          <Label className={`label ${passwordNotValid ? 'invalid' : ''}`}>Password</Label>
+          {/* <input
             type="password"
             className={passwordNotValid ? 'invalid' : undefined}
             onChange={(event) =>
               handleInputChange('password', event.target.value)
             }
+            /> */}
+          <Input
+            type="password"
+            className={passwordNotValid ? 'invalid' : undefined}
+            onChange={(event) => handleInputChange('password', event.target.value)}
           />
         </p>
       </ControlContainer>
