@@ -8,6 +8,8 @@ const ControlContainer = styled.div`
   margin-bottom: 1.5rem;
 `
 
+const Para = styled.p``
+
 const Label = styled.label`
   display: block;
   margin-bottom: 0.5rem;
@@ -54,7 +56,7 @@ export default function AuthInputs() {
       {/* <div className="controls">
       </div> */}
       <ControlContainer>
-        <p>
+        <Para>
           {/* <label className={`label ${emailNotValid ? 'invalid' : ''}`}>Email</label> */}
           <Label className={`label ${emailNotValid ? 'invalid' : ''}`}>Email</Label>
           {/* <input
@@ -67,8 +69,8 @@ export default function AuthInputs() {
             className={emailNotValid ? 'invalid' : undefined}
             onChange={(event) => handleInputChange('email', event.target.value)}
           />
-        </p>
-        <p>
+        </Para>
+        <Para>
           {/* <label className={`label ${passwordNotValid ? 'invalid' : ''}`}>Password</label> */}
           <Label className={`label ${passwordNotValid ? 'invalid' : ''}`}>Password</Label>
           {/* <input
@@ -83,7 +85,7 @@ export default function AuthInputs() {
             className={passwordNotValid ? 'invalid' : undefined}
             onChange={(event) => handleInputChange('password', event.target.value)}
           />
-        </p>
+        </Para>
       </ControlContainer>
       <div className="actions">
         <button type="button" className="text-button">
