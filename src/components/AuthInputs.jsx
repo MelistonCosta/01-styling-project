@@ -67,7 +67,8 @@ export default function AuthInputs() {
             /> */}
           <Input
             type="email"
-            className={emailNotValid ? 'invalid' : undefined}
+            // className={emailNotValid ? 'invalid' : undefined}
+            invalid={emailNotValid}
             onChange={(event) => handleInputChange('email', event.target.value)}
           />
         </Para>
@@ -84,7 +85,8 @@ export default function AuthInputs() {
             /> */}
           <Input
             type="password"
-            className={passwordNotValid ? 'invalid' : undefined}
+            // className={passwordNotValid ? 'invalid' : undefined}
+            invalid={passwordNotValid}
             onChange={(event) => handleInputChange('password', event.target.value)}
           />
         </Para>
