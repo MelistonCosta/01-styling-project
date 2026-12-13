@@ -55,7 +55,7 @@ export default function AuthInputs() {
   const emailNotValid = submitted && !enteredEmail.includes('@');
   const passwordNotValid = submitted && enteredPassword.trim().length < 6;
 
-  return ( 
+  return (
     <div id="auth-inputs">
       {/* <div className="controls">
       </div> */}
