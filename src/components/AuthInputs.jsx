@@ -26,7 +26,7 @@ const Label = styled.label`
 
 const Input = styled.input`
   width: 100%;
-  padding: 0.75rem 1rem;
+  padding: 0.75rem 1rem; 
   line-height: 1.5;
   background-color: ${({ $invalid }) => ($invalid ? '#fed2d2' : '#d1d5db' )};
   color: ${({ $invalid }) => ($invalid ? 'tomato' : '#374151' )};
