@@ -20,7 +20,7 @@ const Label = styled.label`
   font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.1em;
-  text-transform: uppercase;
+  text-transform: uppercase; 
   color: ${({ $invalid }) => ($invalid ? 'tomato' : '#6b7280' )};
 `
 
