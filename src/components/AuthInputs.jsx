@@ -54,7 +54,7 @@ export default function AuthInputs() {
             label = "Email"
             type="email"
             // className={emailNotValid ? 'invalid' : undefined}
-            $invalid={emailNotValid}
+            invalid={emailNotValid}
             onChange={(event) => handleInputChange('email', event.target.value)}
           />
         {/* </Para> */}
@@ -73,7 +73,7 @@ export default function AuthInputs() {
             label = "Password"
             type="password"
             // className={passwordNotValid ? 'invalid' : undefined}
-            $invalid={passwordNotValid}
+            invalid={passwordNotValid}
             onChange={(event) => handleInputChange('password', event.target.value)}
           />
         {/* </Para> */}
