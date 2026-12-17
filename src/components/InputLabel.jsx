@@ -26,6 +26,6 @@ export default function CustomInput({label, invalid, className, ...props}) {
         <p>
             <Label className={`label ${className ?? ''}`.trim()} $invalid={invalid}>{ label }</Label>
             <Input $invalid={invalid} {...props} />
-        </p>
+        </p> 
     )
 }
