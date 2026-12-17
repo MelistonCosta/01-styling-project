@@ -22,7 +22,7 @@ const Input = styled.input`
 `
 
 export default function CustomInput({label, invalid, className, ...props}) {
-    return (
+    return ( 
         <p>
             <Label className={`label ${className ?? ''}`.trim()} $invalid={invalid}>{ label }</Label>
             <Input $invalid={invalid} {...props} />
